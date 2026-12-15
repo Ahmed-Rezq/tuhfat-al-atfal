@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>متن تحفة الأطفال — الشرح والكتاب وخطة الختم</title>
-<meta name="description" content="متن تحفة الأطفال في تجويد القرآن: عشر حلقات شرح للشيخ د. عثمان الخميس، نسخة الكتاب كاملة للقراءة والتحميل، وخطة من سبع خطوات لختم المتن.">
+<title>متن تحفة الأطفال — الشرح والكتاب والاستماع وخطة الختم</title>
+<meta name="description" content="متن تحفة الأطفال في تجويد القرآن: عشر حلقات شرح للشيخ د. عثمان الخميس، نسخة الكتاب كاملة للقراءة والتحميل، استماع للمتن كامل بصوت الشيخ سعد الغامدي، وخطة عشر خطوات على ترتيب أبواب الكتاب.">
 <meta name="theme-color" content="#06161d" id="themeColor">
 <meta property="og:type" content="website">
-<meta property="og:title" content="متن تحفة الأطفال — الشرح والكتاب وخطة الختم">
-<meta property="og:description" content="عشر حلقات شرح لمتن تحفة الأطفال، نسخة الكتاب للقراءة والتحميل، وخطة سبع خطوات لختم المتن.">
+<meta property="og:title" content="متن تحفة الأطفال — الشرح والكتاب والاستماع وخطة الختم">
+<meta property="og:description" content="عشر حلقات شرح لمتن تحفة الأطفال، نسخة الكتاب للقراءة والتحميل، استماع للمتن كامل، وخطة عشر خطوات على ترتيب أبواب الكتاب.">
 <meta property="og:locale" content="ar_EG">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e2b36'/%3E%3Cg fill='none' stroke='%23d8b25f' stroke-width='2.6'%3E%3Crect x='20' y='20' width='24' height='24'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -118,8 +118,14 @@ img{max-width:100%}
 
 /* ---------- two big tiles ---------- */
 main{padding-bottom:clamp(34px,5vw,60px)}
-.tiles{display:grid;gap:clamp(18px,3vw,30px);grid-template-columns:1fr;margin-top:clamp(20px,3vw,34px)}
-@media(min-width:880px){.tiles{grid-template-columns:1fr 1fr}}
+.tiles{display:grid;gap:clamp(16px,2.2vw,26px);grid-template-columns:1fr;margin-top:clamp(20px,3vw,34px)}
+@media(min-width:720px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1040px){
+  .tile-txt h2{font-size:clamp(26px,3.2vw,34px)}
+  .tile-txt p{font-size:clamp(14.5px,1.4vw,16.5px)}
+  .tile-txt{padding:clamp(18px,2.2vw,26px)}
+}
 .tile{position:relative;display:block;text-decoration:none;aspect-ratio:1/1;border-radius:var(--radius);
   overflow:hidden;border:3px solid var(--tile-border);box-shadow:var(--shadow);
   transition:transform .22s ease,box-shadow .22s ease;scroll-margin-top:104px}
@@ -260,6 +266,14 @@ main{padding-bottom:clamp(34px,5vw,60px)}
 .review li::before{content:"✦";position:absolute;inset-inline-start:0;color:var(--gold);font-size:13px;top:2px}
 .plan-note{margin:14px 0 0;font-size:15px;color:var(--muted)}
 
+/* listening */
+.listen-tips{display:grid;gap:12px;margin-top:18px}
+@media(min-width:820px){.listen-tips{grid-template-columns:repeat(3,1fr)}}
+.tip{padding:16px 18px;border-radius:20px;background:var(--card-3);border:1px solid var(--line)}
+.tip h3{font-family:var(--font);font-weight:800;font-size:17.5px;line-height:1.5;color:var(--title);margin:0}
+.tip p{margin:6px 0 0;font-size:15.5px;color:var(--muted);font-weight:600;line-height:1.8}
+.chips a.jump{text-decoration:none;display:inline-flex;align-items:center}
+
 /* about */
 .about{display:grid;gap:clamp(18px,3vw,30px)}
 @media(min-width:860px){.about{grid-template-columns:1.1fr .9fr}}
@@ -347,10 +361,11 @@ main{padding-bottom:clamp(34px,5vw,60px)}
         <a href="#/home" data-route="home"><span class="mi" aria-hidden="true">⌂</span> الرئيسية</a>
         <a href="#/videos" data-route="videos"><span class="mi" aria-hidden="true">▶</span> الفيديوهات</a>
         <a href="#/book" data-route="book"><span class="mi" aria-hidden="true">❖</span> الكتاب</a>
+        <a href="#/listen" data-route="listen"><span class="mi" aria-hidden="true">♫</span> الاستماع للمتن</a>
         <a href="#/plan" data-route="plan"><span class="mi" aria-hidden="true">✓</span> خطة الختم</a>
         <a href="#/about" data-route="about"><span class="mi" aria-hidden="true">✦</span> عن المتن</a>
         <div class="menu-sep"></div>
-        <p class="menu-foot">١٠ حلقات شرح · كتاب ٥ صفحات · خطة ختم</p>
+        <p class="menu-foot">١٠ حلقات شرح · كتاب ٥ صفحات · استماع للمتن · خطة ختم</p>
       </nav>
     </div>
     <button class="theme-btn" id="themeBtn" type="button" aria-pressed="true">
@@ -370,7 +385,7 @@ main{padding-bottom:clamp(34px,5vw,60px)}
       <p class="author">للعلامة سليمان الجمزوري</p>
     </div>
     <p class="hero-sub">راجعه وضبط أبياته: أبو حفص محمد بن إسماعيل — معلّم أول القرآن الكريم بالأزهر</p>
-    <p class="hero-lead">عشر حلقات شرح، ونسخة الكتاب للقراءة والتحميل، وخطة سبع خطوات تختم بيها المتن.</p>
+    <p class="hero-lead">عشر حلقات شرح، ونسخة الكتاب للقراءة والتحميل، واستماع للمتن كامل، وخطة عشر خطوات تختم بيها المتن.</p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="#/videos">شاهد الشرح</a>
       <a class="btn btn-ghost" href="#/plan">ابدأ الخطة</a>
@@ -404,6 +419,15 @@ main{padding-bottom:clamp(34px,5vw,60px)}
           <span class="tile-go">اقرأ الكتاب ←</span>
         </div>
       </a>
+      <a class="tile" href="#/listen">
+        <img class="art" src="tile-listen.webp" alt="ليل في الصحراء: هلال ونجوم ومسجد، وسماعة ذهبية كبيرة على حامل خشبي جنبها بوق جرامافون وفانوس مضيء" width="1100" height="1100">
+        <span class="tile-badge">٦١ بيت</span>
+        <div class="tile-txt">
+          <h2>الاستماع للمتن</h2>
+          <p>المتن كامل بصوت الشيخ سعد الغامدي، تسمعه وتتابع الأبيات</p>
+          <span class="tile-go">اسمع المتن ←</span>
+        </div>
+      </a>
     </section>
 
   </div>
@@ -419,31 +443,35 @@ main{padding-bottom:clamp(34px,5vw,60px)}
       <div class="block-head">
         <div>
           <h2 id="plan-h">خطة الختم</h2>
-          <p class="sub">سبع خطوات: تسمع الشرح، تقرأ الأبيات، وتختم المتن</p>
+          <p class="sub">عشر خطوات على ترتيب أبواب الكتاب وحلقات الشرح: تسمع الباب، تقرأ أبياته، وتختم المتن</p>
         </div>
-        <span class="chip">٧ خطوات</span>
+        <span class="chip">١٠ خطوات</span>
       </div>
       <div class="block-body">
         <div class="plan-top">
-          <span class="pcount" id="pcount" aria-live="polite">خلصت ٠ من ٧</span>
-          <span class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" aria-label="تقدم الخطة" id="pbar"><span></span></span>
+          <span class="pcount" id="pcount" aria-live="polite">خلصت ٠ من ١٠</span>
+          <span class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="تقدم الخطة" id="pbar"><span></span></span>
         </div>
         <ol class="steps">
-<li class="step" data-step="1"><span class="no">١</span><div class="step-body"><h3>مقدمة الكتاب</h3><p>تعرّف على صاحب المتن وباب التجويد، واقرأ الأبيات ١–٥.</p><div class="chips"><button class="jump" type="button" data-play="1">شاهد الحلقة ١</button><button class="jump jump-book" type="button" data-page="2">اقرأ صفحة ٢</button></div></div><label class="done"><input type="checkbox" data-done="1"><span>خلصتها</span></label></li>
-<li class="step" data-step="2"><span class="no">٢</span><div class="step-body"><h3>أحكام النون الساكنة والتنوين</h3><p>الإظهار والإدغام والإقلاب والإخفاء — الأبيات ٦–١٦.</p><div class="chips"><button class="jump" type="button" data-play="2">شاهد الحلقة ٢</button><button class="jump jump-book" type="button" data-page="2">اقرأ صفحة ٢</button></div></div><label class="done"><input type="checkbox" data-done="2"><span>خلصتها</span></label></li>
-<li class="step" data-step="3"><span class="no">٣</span><div class="step-body"><h3>النون والميم المشددتان، والميم الساكنة</h3><p>الأبيات ١٧–٢٣.</p><div class="chips"><button class="jump" type="button" data-play="3">شاهد الحلقة ٣</button><button class="jump" type="button" data-play="4">شاهد الحلقة ٤</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة ٣</button></div></div><label class="done"><input type="checkbox" data-done="3"><span>خلصتها</span></label></li>
-<li class="step" data-step="4"><span class="no">٤</span><div class="step-body"><h3>أحكام لام (أل) ولام الفعل</h3><p>الأبيات ٢٤–٢٩.</p><div class="chips"><button class="jump" type="button" data-play="5">شاهد الحلقة ٥</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة ٣</button></div></div><label class="done"><input type="checkbox" data-done="4"><span>خلصتها</span></label></li>
-<li class="step" data-step="5"><span class="no">٥</span><div class="step-body"><h3>المثلين والمتقاربين والمتجانسين</h3><p>الأبيات ٣٠–٣٤.</p><div class="chips"><button class="jump" type="button" data-play="6">شاهد الحلقة ٦</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة ٣</button><button class="jump jump-book" type="button" data-page="4">اقرأ صفحة ٤</button></div></div><label class="done"><input type="checkbox" data-done="5"><span>خلصتها</span></label></li>
-<li class="step" data-step="6"><span class="no">٦</span><div class="step-body"><h3>أقسام المد وأحكامه</h3><p>الأبيات ٣٥–٤٧.</p><div class="chips"><button class="jump" type="button" data-play="7">شاهد الحلقة ٧</button><button class="jump" type="button" data-play="8">شاهد الحلقة ٨</button><button class="jump jump-book" type="button" data-page="4">اقرأ صفحة ٤</button></div></div><label class="done"><input type="checkbox" data-done="6"><span>خلصتها</span></label></li>
-<li class="step" data-step="7"><span class="no">٧</span><div class="step-body"><h3>المد اللازم والخاتمة</h3><p>الأبيات ٤٨–٦١، وبكده تكون ختمت المتن.</p><div class="chips"><button class="jump" type="button" data-play="9">شاهد الحلقة ٩</button><button class="jump" type="button" data-play="10">شاهد الحلقة ١٠</button><button class="jump jump-book" type="button" data-page="5">اقرأ صفحة ٥</button></div></div><label class="done"><input type="checkbox" data-done="7"><span>خلصتها</span></label></li>
+<li class="step" data-step="1"><span class="no">١</span><div class="step-body"><h3>مقدمة الكتاب</h3><p>الأبيات ١–٥: مقدمة الناظم وسبب نظم المتن.</p><div class="chips"><button class="jump" type="button" data-play="1">شاهد الحلقة ١</button><button class="jump jump-book" type="button" data-page="2">اقرأ صفحة 2</button></div></div><label class="done"><input type="checkbox" data-done="1"><span>خلصتها</span></label></li>
+<li class="step" data-step="2"><span class="no">٢</span><div class="step-body"><h3>أحكام النون الساكنة والتنوين</h3><p>الأبيات ٦–١٦: الإظهار والإدغام والإقلاب والإخفاء.</p><div class="chips"><button class="jump" type="button" data-play="2">شاهد الحلقة ٢</button><button class="jump jump-book" type="button" data-page="2">اقرأ صفحة 2</button></div></div><label class="done"><input type="checkbox" data-done="2"><span>خلصتها</span></label></li>
+<li class="step" data-step="3"><span class="no">٣</span><div class="step-body"><h3>أحكام النون والميم المشددتين</h3><p>البيت ١٧: وجوب الغُنّة في النون والميم المشددتين.</p><div class="chips"><button class="jump" type="button" data-play="3">شاهد الحلقة ٣</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة 3</button></div></div><label class="done"><input type="checkbox" data-done="3"><span>خلصتها</span></label></li>
+<li class="step" data-step="4"><span class="no">٤</span><div class="step-body"><h3>أحكام الميم الساكنة</h3><p>الأبيات ١٨–٢٣: الإخفاء الشفوي والإدغام والإظهار.</p><div class="chips"><button class="jump" type="button" data-play="4">شاهد الحلقة ٤</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة 3</button></div></div><label class="done"><input type="checkbox" data-done="4"><span>خلصتها</span></label></li>
+<li class="step" data-step="5"><span class="no">٥</span><div class="step-body"><h3>حكم لام أل ولام الفعل</h3><p>الأبيات ٢٤–٢٩: الإظهار والإدغام.</p><div class="chips"><button class="jump" type="button" data-play="5">شاهد الحلقة ٥</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة 3</button></div></div><label class="done"><input type="checkbox" data-done="5"><span>خلصتها</span></label></li>
+<li class="step" data-step="6"><span class="no">٦</span><div class="step-body"><h3>المثلين والمتقاربين والمتجانسين</h3><p>الأبيات ٣٠–٣٤.</p><div class="chips"><button class="jump" type="button" data-play="6">شاهد الحلقة ٦</button><button class="jump jump-book" type="button" data-page="3">اقرأ صفحة 3</button><button class="jump jump-book" type="button" data-page="4">اقرأ صفحة 4</button></div></div><label class="done"><input type="checkbox" data-done="6"><span>خلصتها</span></label></li>
+<li class="step" data-step="7"><span class="no">٧</span><div class="step-body"><h3>أقسام المد</h3><p>الأبيات ٣٥–٤١: المد الأصلي والفرعي وأسباب المد.</p><div class="chips"><button class="jump" type="button" data-play="7">شاهد الحلقة ٧</button><button class="jump jump-book" type="button" data-page="4">اقرأ صفحة 4</button></div></div><label class="done"><input type="checkbox" data-done="7"><span>خلصتها</span></label></li>
+<li class="step" data-step="8"><span class="no">٨</span><div class="step-body"><h3>أحكام المد</h3><p>الأبيات ٤٢–٤٧: الوجوب والجواز واللزوم.</p><div class="chips"><button class="jump" type="button" data-play="8">شاهد الحلقة ٨</button><button class="jump jump-book" type="button" data-page="4">اقرأ صفحة 4</button></div></div><label class="done"><input type="checkbox" data-done="8"><span>خلصتها</span></label></li>
+<li class="step" data-step="9"><span class="no">٩</span><div class="step-body"><h3>أقسام المد اللازم</h3><p>الأبيات ٤٨–٥٧: الكلمي والحرفي، المثقل والمخفف.</p><div class="chips"><button class="jump" type="button" data-play="9">شاهد الحلقة ٩</button><button class="jump jump-book" type="button" data-page="5">اقرأ صفحة 5</button></div></div><label class="done"><input type="checkbox" data-done="9"><span>خلصتها</span></label></li>
+<li class="step" data-step="10"><span class="no">١٠</span><div class="step-body"><h3>الخاتمة</h3><p>الأبيات ٥٨–٦١، وبكده تكون ختمت المتن.</p><div class="chips"><button class="jump" type="button" data-play="10">شاهد الحلقة ١٠</button><button class="jump jump-book" type="button" data-page="5">اقرأ صفحة 5</button></div></div><label class="done"><input type="checkbox" data-done="10"><span>خلصتها</span></label></li>
         </ol>
         <div class="review">
           <h3>المراجعة الختامية</h3>
           <ul>
+            <li>اسمع المتن كامل من صفحة الاستماع، وتابع الأبيات من الكتاب.</li>
             <li>اقرأ المتن كامل من غير توقف، ولو وقفت عند بيت ارجع للحلقة اللي شرحته.</li>
             <li>اختبر نفسك: عدّ أحكام النون الأربعة، وأقسام المد، والفرق بين الإظهار والإدغام في الميم.</li>
-            <li>اسمع الحلقة العاشرة مرة أخيرة، وبعدها اعتبر المتن ختم.</li>
           </ul>
+          <div class="chips"><a class="jump" href="#/listen">اسمع المتن</a><a class="jump jump-book" href="#/book">افتح الكتاب</a></div>
         </div>
         <p class="plan-note">علامات الخطوة بتتحفظ على جهازك، فتقدر ترجع تكمل من مكانك.</p>
       </div>
@@ -526,6 +554,52 @@ main{padding-bottom:clamp(34px,5vw,60px)}
     </section>
     </section>
 
+    <section class="view" id="view-listen">
+      <div class="view-head">
+        <nav class="crumb" aria-label="مسار التصفح"><a href="#/home">الرئيسية</a><span class="sp">›</span><span class="now">الاستماع للمتن</span></nav>
+      </div>
+    <section class="block" id="listen" aria-labelledby="listen-h">
+      <div class="block-head">
+        <div>
+          <h2 id="listen-h">الاستماع للمتن</h2>
+          <p class="sub">متن تحفة الأطفال كامل بصوت الشيخ سعد الغامدي</p>
+        </div>
+        <span class="chip">٦١ بيت</span>
+      </div>
+      <div class="block-body">
+        <div class="player" id="listenPlayer">
+          <img class="poster" src="listen-poster.webp" alt="الاستماع لمتن تحفة الأطفال" width="1280" height="720">
+          <button class="play-big" id="playListen" type="button">
+            <span class="ring" aria-hidden="true">▶</span>
+            شغّل الاستماع
+          </button>
+        </div>
+        <div class="listen-tips">
+          <div class="tip">
+            <h3>١. اسمع من غير الكتاب</h3>
+            <p>مرة كاملة عشان ودنك تتعوّد على الوزن، من غير ما تحاول تحفظ.</p>
+          </div>
+          <div class="tip">
+            <h3>٢. اسمع باب باب</h3>
+            <p>افتح صفحة الباب من الكتاب وتابع الأبيات بعينك وإنت بتسمع.</p>
+          </div>
+          <div class="tip">
+            <h3>٣. اسمع من غير ما تبص</h3>
+            <p>ولو وقفت عند بيت، ارجع للحلقة اللي شرحته في الفيديوهات.</p>
+          </div>
+        </div>
+        <div class="chips">
+          <a class="jump jump-book" href="#/book">افتح الكتاب</a>
+          <a class="jump" href="#/plan">خطة الختم</a>
+        </div>
+      </div>
+      <div class="block-foot">
+        <span>المتن بصوت الشيخ سعد الغامدي</span>
+        <a href="https://www.youtube.com/watch?v=cNEW_u2ycV4" target="_blank" rel="noopener">الفيديو على يوتيوب ↗</a>
+      </div>
+    </section>
+    </section>
+
     <section class="view" id="view-about">
       <div class="view-head">
         <nav class="crumb" aria-label="مسار التصفح"><a href="#/home">الرئيسية</a><span class="sp">›</span><span class="now">عن المتن</span></nav>
@@ -535,7 +609,7 @@ main{padding-bottom:clamp(34px,5vw,60px)}
         <div>
           <h2 id="about-h">عن المتن</h2>
           <p>«تحفة الأطفال» منظومة شعرية في علم التجويد، تُقرأ وتُحفظ في الكتاتيب والمعاهد، وتجمع أبواب التجويد في أبيات سهلة الحفظ.</p>
-          <p>وهذه الصفحة تجمع الشرح الصوتي للمتن، ونسخة الكتاب كاملةً للقراءة والتحميل، وخطة واضحة تمشي عليها لحد ما تختم.</p>
+          <p>وهذه الصفحة تجمع الشرح الصوتي للمتن، ونسخة الكتاب كاملةً للقراءة والتحميل، وتسجيل كامل للمتن تسمعه، وخطة على ترتيب أبواب الكتاب تمشي عليها لحد ما تختم.</p>
           <p class="quote">«وبعدُ هذا النظمُ للمُريدِ &nbsp;في النونِ والتنوينِ والمدودِ»</p>
         </div>
         <div>
@@ -564,7 +638,7 @@ main{padding-bottom:clamp(34px,5vw,60px)}
 
 <footer class="site-foot">
   <div class="wrap">
-    <span><span class="orn">✦</span> متن تحفة الأطفال — الشرح والكتاب وخطة الختم</span>
+    <span><span class="orn">✦</span> متن تحفة الأطفال — الشرح والكتاب والاستماع وخطة الختم</span>
     <span>الحلقات من قائمة قناة الشيخ د. عثمان الخميس على يوتيوب</span>
   </div>
 </footer>
@@ -599,17 +673,18 @@ main{padding-bottom:clamp(34px,5vw,60px)}
   var posterHTML = player.innerHTML;
   var eps = Array.prototype.slice.call(document.querySelectorAll('.ep'));
 
-  function frame(src, title) {
+  function mount(el, src, title) {
     var f = document.createElement('iframe');
     f.src = src;
     f.title = title || 'مشغل الفيديو';
     f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
     f.setAttribute('allowfullscreen', '');
     f.setAttribute('loading', 'lazy');
-    player.innerHTML = '';
-    player.appendChild(f);
-    player.classList.add('playing');
+    el.innerHTML = '';
+    el.appendChild(f);
+    el.classList.add('playing');
   }
+  function frame(src, title) { mount(player, src, title); }
   function playVideo(id, title) {
     frame('https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&list=' + PLAYLIST, title);
     eps.forEach(function (a) { a.classList.toggle('active', a.dataset.id === id); });
@@ -631,6 +706,22 @@ main{padding-bottom:clamp(34px,5vw,60px)}
     player.innerHTML = posterHTML;
     player.classList.remove('playing');
     eps.forEach(function (a) { a.classList.remove('active'); });
+  }
+
+  // ---------- listening ----------
+  var LISTEN_ID = 'cNEW_u2ycV4';
+  var listenPlayer = document.getElementById('listenPlayer');
+  var listenPosterHTML = listenPlayer ? listenPlayer.innerHTML : '';
+  function stopListen() {
+    if (!listenPlayer || !listenPlayer.classList.contains('playing')) return;
+    listenPlayer.innerHTML = listenPosterHTML;
+    listenPlayer.classList.remove('playing');
+  }
+  if (listenPlayer) {
+    listenPlayer.addEventListener('click', function (e) {
+      if (!e.target || !e.target.closest || !e.target.closest('#playListen')) return;
+      mount(listenPlayer, 'https://www.youtube-nocookie.com/embed/' + LISTEN_ID + '?autoplay=1&rel=0&modestbranding=1', 'الاستماع لمتن تحفة الأطفال');
+    });
   }
 
   // ---------- book ----------
@@ -695,10 +786,10 @@ main{padding-bottom:clamp(34px,5vw,60px)}
     bar.style.width = pct + '%';
     pcount.textContent = 'خلصت ' + arNum(done) + ' من ' + arNum(steps.length);
     pbarEl.setAttribute('aria-valuenow', String(done));
-    try { localStorage.setItem('taf-plan', JSON.stringify(steps.map(function (s) { return s.querySelector('input').checked ? 1 : 0; }))); } catch (e) {}
+    try { localStorage.setItem('taf-plan-v2', JSON.stringify(steps.map(function (s) { return s.querySelector('input').checked ? 1 : 0; }))); } catch (e) {}
   }
   var saved = [];
-  try { saved = JSON.parse(localStorage.getItem('taf-plan') || '[]'); } catch (e) {}
+  try { saved = JSON.parse(localStorage.getItem('taf-plan-v2') || '[]'); } catch (e) {}
   steps.forEach(function (s, i) {
     var input = s.querySelector('input');
     if (saved[i]) input.checked = true;
@@ -725,12 +816,13 @@ main{padding-bottom:clamp(34px,5vw,60px)}
   });
 
   // ---------- pages + dropdown menu ----------
-  var ROUTES = ['home', 'videos', 'book', 'plan', 'about'];
-  var LABELS = { home: 'الرئيسية', videos: 'الفيديوهات', book: 'الكتاب', plan: 'خطة الختم', about: 'عن المتن' };
+  var ROUTES = ['home', 'videos', 'listen', 'book', 'plan', 'about'];
+  var LABELS = { home: 'الرئيسية', videos: 'الفيديوهات', listen: 'الاستماع للمتن', book: 'الكتاب', plan: 'خطة الختم', about: 'عن المتن' };
   var pageLabel = document.getElementById('pageLabel');
   var TITLES = {
-    home: 'متن تحفة الأطفال — الشرح والكتاب وخطة الختم',
+    home: 'متن تحفة الأطفال — الشرح والكتاب والاستماع وخطة الختم',
     videos: 'الفيديوهات — متن تحفة الأطفال',
+    listen: 'الاستماع للمتن — متن تحفة الأطفال',
     book: 'الكتاب — متن تحفة الأطفال',
     plan: 'خطة الختم — متن تحفة الأطفال',
     about: 'عن المتن — متن تحفة الأطفال'
@@ -754,6 +846,7 @@ main{padding-bottom:clamp(34px,5vw,60px)}
     if (ROUTES.indexOf(r) < 0) r = 'home';
     if (r === current) return;
     if (current === 'videos' && r !== 'videos') stopVideo();
+    if (current === 'listen' && r !== 'listen') stopListen();
     ROUTES.forEach(function (k) { views[k].classList.toggle('on', k === r); });
     menuLinks.forEach(function (a) {
       var on = a.dataset.route === r;
